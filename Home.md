@@ -13,7 +13,7 @@ The next step to get this was a PCB design that can be used as a direct replacem
 
 The mainboard - called 'Turnigy 5x Arduino RcLib Hacking Mainboard' - is prepared to take an Arduino Nano and some other components, still quite easy and quick to be soldered and remaining cost effecient.
 
-A certain chapter for the hardware is planned to come up soon here.
+Check the [hardware page](Hardware) for more details.
 
 ## Software features
 - FrSky compatibility, but should be simply replaceable with Spektrum DSM or others
