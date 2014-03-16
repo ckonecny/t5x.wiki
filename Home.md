@@ -26,7 +26,7 @@ A certain chapter for the hardware is planned to come up soon here.
 - 1 2-pos Switch
 - 1 potentiometer
 - several model profiles to be chosen from providing dedicated model related parameters like EXPO/DR-settings, voltage alarm levels, etc.
-- flight timer (planned)
+- flight timer
 - silent mode
 - voice module (planned) to get voice announcements for selected model, telemetry warnings, etc.
 
