@@ -10,7 +10,7 @@ See the circuit diagram as well:
 If you are interested in a plain PCB, please contact me directly through github.
 I might share the eagle files lateron.
 
-However, the additional hardware required to get the Turnigy 5x together with the Hacking Mainboard ready to run 5x with all it's features is:
+However, the complete list of hardware required to get the Turnigy 5x together with the Hacking Mainboard ready to run t5x with all it's features is:
 
 | Component         | Amount | 
 | -------------------------- |-------:|
