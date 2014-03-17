@@ -24,7 +24,7 @@ However, the complete list of hardware required to get the Turnigy 5x together w
 | 2k 1206                    | 1      |
 | 10k 1206                   | 5      |
 | 200 1206                   | 10     |
-| BC847 SOT-3                | 10     |
+| BC847 SOT-3                | 1      |
 | LED 3mm                    | 1      |
 | 5V Buzzer                  | 1      |
 | Polulu 9V U3V12F9          | 1      |
