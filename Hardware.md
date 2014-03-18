@@ -14,11 +14,11 @@ However, the complete list of hardware required to get the Turnigy 5x together w
 
 | Component         | Amount | 
 | -------------------------- |-------:|
-| Hobbyking Turnigy 5x       | 1      |
-| Frsky DHT DIY Module       | 1      |
-| 3-pos Switch               | 2      |
-| Potentiometer with Knob    | 1      |
-| Arduino Nano               | 1      |
+| [Hobbyking Turnigy 5x](https://www.hobbyking.com/hobbyking/store/__43854__Turnigy_5X_5Ch_Mini_Transmitter_and_Receiver_Mode_2_.html)       | 1      |
+| [Frsky DHT DIY Module](https://www.hobbyking.com/hobbyking/store/__17205__FrSky_DHT_8ch_DIY_Telemetry_Compatible_Transmitter_Module.html)       | 1      |
+| [3-pos Switch](https://www.hobbyking.com/hobbyking/store/__52181__FrSKY_Replacement_3_Position_Switch_with_Long_Round_Toggle_for_Taranis_Transmitter.html)               | 2      |
+| [Potentiometer with Knob](https://www.hobbyking.com/hobbyking/store/uh_viewItem.asp?idProduct=39510)    | 1      |
+| [Arduino Nano](https://www.hobbyking.com/hobbyking/store/__46902__Arduino_Nano_V3_0_Microcontroller_Board.html?strSearch=arduino%20nano)               | 1      |
 | 100nF 1206                 | 9      |
 | 1k 1206                    | 2      |
 | 2k 1206                    | 1      |
@@ -26,10 +26,10 @@ However, the complete list of hardware required to get the Turnigy 5x together w
 | 200 1206                   | 10     |
 | BC847 SOT-3                | 1      |
 | LED 3mm                    | 1      |
-| 5V Buzzer                  | 1      |
-| Polulu 9V U3V12F9          | 1      |
+| [5V Buzzer](http://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=5v+buzzer&LH_PrefLoc=2&_sop=15)                  | 1      |
+| [Polulu 9V U3V12F9](http://www.pololu.com/product/2116)          | 1      |
 | 2.54mm Pin Header male     | 44     |
-| JST 2.0 PH 2-Pin connector | 4      |
-| JST 2.0 PH 3-Pin connector | 7      |
+| [JST 2.0 PH 2-Pin connector](http://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=JST+2.0+PH+2-Pin&rt=nc&LH_PrefLoc=2) | 4      |
+| [JST 2.0 PH 3-Pin connector](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=JST+2.0+PH+3-Pin&rt=nc&LH_PrefLoc=2) | 7      |
 
 
