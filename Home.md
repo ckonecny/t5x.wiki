@@ -30,4 +30,4 @@ Check the [hardware page](Hardware) for more details.
 - silent mode
 - voice module (planned) to get voice announcements for selected model, telemetry warnings, etc.
 
-currently the software supporting the above claims approx. 10kByte keeping enough space left for extensions like for instance an I2C-Display or whatever other ideas might come up.
+currently the software supporting the above claims approx. 11kByte keeping enough space left for extensions like for instance an I2C-Display or whatever other ideas might come up.
