@@ -25,9 +25,10 @@ Check the [hardware page](Hardware) for more details.
 - 2 3-pos Switches
 - 1 2-pos Switch
 - 1 potentiometer
-- several model profiles to be chosen from providing dedicated model related parameters like EXPO/DR-settings, voltage alarm levels, etc.
-- flight timer
-- silent mode
+- 3 model profiles to be chosen from providing dedicated model related parameters like EXPO/DR-settings, voltage alarm levels, etc. (we might extend the number of model profiles lateron if needed)
+- flight timer with signaling every minute, last ten seconds and target time reached
+- silent mode (disabling buzzer and use LED instead)
 - voice module (planned) to get voice announcements for selected model, telemetry warnings, etc.
+- free configurable channel layout for each model profile
 
 currently the software supporting the above claims approx. 11kByte keeping enough space left for extensions like for instance an I2C-Display or whatever other ideas might come up.
