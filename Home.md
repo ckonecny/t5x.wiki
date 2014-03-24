@@ -26,13 +26,13 @@ Check the [hardware page](Hardware) for more details.
 - 1 2-pos Switch
 - 1 potentiometer
 - 9 model profiles to be chosen from providing dedicated model related parameters like EXPO/DR-settings, voltage alarm levels, etc. 
-- 3 flight modes configurable for each model profile.
+- 6 flight modes configurable for each model profile.
 - flight timer with signaling every minute, last ten seconds and target time reached
 - silent mode (disabling buzzer and use LED instead)
 - free configurable channel layout for each model profile
+- virtual flight mode channel to control e.g. APM or others using a single channel with 6 different configurable values.
 
-currently the software supporting the above claims approx. 11kByte keeping enough space left for extensions like for instance an I2C-Display or whatever other ideas might come up.
+currently the software supporting the above claims approx. 14kByte keeping enough space left for extensions like for instance an I2C-Display or whatever other ideas might come up.
 
 PLANNED: 
 - support for low-cost voice module to realize voice announcements for selected model, telemetry warnings, flight modes, etc.
-- more flight modes by combining 3-pos/2-pos switches with an optional virtual fligh mode channel. E.g. APM/Arducopter is using one channel for switching between 6 different flight modes
