@@ -22,7 +22,7 @@ However, the complete list of hardware required to get the Turnigy 5x together w
 | 100nF 1206                 | 9      |
 | 1k 1206                    | 2      |
 | 2k 1206                    | 1      |
-| 10k 1206                   | 5      |
+| 10k 1206                   | 6      |
 | 200 1206                   | 10     |
 | BC847 SOT-3                | 1      |
 | LED 3mm                    | 1      |
