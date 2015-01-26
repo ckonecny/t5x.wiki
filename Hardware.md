@@ -7,8 +7,7 @@ Here is, how the PCB called "Turnigy 5x Arduino RcLib Hacking Mainboard Rev 1.0"
 See the circuit diagram as well:
 ![](http://picload.org/image/lacgdww/t5x_hacking_mb_c.jpg)
 
-If you are interested in a plain PCB, please contact me directly through github.
-I might share the eagle files lateron.
+[Eagle Files] (https://www.dropbox.com/s/54gsmht66h3617d/5xArdunioNano1.7.zip?dl=0) are available for free 
 
 However, the complete list of hardware required to get the Turnigy 5x together with the Hacking Mainboard ready to run t5x with all it's features is:
 
